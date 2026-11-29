@@ -118,4 +118,25 @@ window.CARICATURE_SCHEDULE = [
     partnerId: "fried-chicken-daddy",
     note: "現場似顏繪 · Live caricature",
   },
+  {
+    date: "2026-12-04",
+    time: "19:00–21:30",
+    artist: "William",
+    partnerId: "fried-chicken-daddy",
+    note: "現場似顏繪 · Live caricature",
+  },
+  {
+    date: "2026-12-11",
+    time: "19:00–21:30",
+    artist: "William",
+    partnerId: "fried-chicken-daddy",
+    note: "現場似顏繪 · Live caricature",
+  },
+  {
+    date: "2026-12-18",
+    time: "19:00–21:30",
+    artist: "William",
+    partnerId: "fried-chicken-daddy",
+    note: "現場似顏繪 · Live caricature",
+  },
 ];
