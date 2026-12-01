@@ -14,10 +14,9 @@ window.CARICATURE_PARTNERS = {
 };
 
 /**
- * Synced from Google Calendar (per-event artist / time).
+ * Schedule source of truth. Edit events in this file directly.
  * `partnerId` links to CARICATURE_PARTNERS — do not hardcode one venue in page copy.
- * Source: 香港有個似顏隊日程表 (Asia/Hong_Kong); ICS Z times converted to HKT.
- * Last sync: 2026-11-06
+ * Times are Asia/Hong_Kong. Do not sync this list from Google Calendar.
  */
 window.CARICATURE_SCHEDULE = [
   {

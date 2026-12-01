@@ -2,7 +2,7 @@
  * Crew members — profile + optional social links.
  * Only include social keys each person actually has (instagram / facebook / youtube).
  * Replace photos under assets/artists/<id>/profile.jpeg (FB avatars cannot be hotlinked reliably).
- * `name` should match calendar SUMMARY where possible.
+ * `name` is the crew name shown on the schedule.
  */
 window.CARICATURE_ARTISTS = [
   {
