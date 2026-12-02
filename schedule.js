@@ -120,7 +120,7 @@ window.CARICATURE_SCHEDULE = [
   {
     date: "2026-12-04",
     time: "19:00–21:30",
-    artist: "William",
+    artist: "威哥",
     partnerId: "fried-chicken-daddy",
     note: "現場似顏繪 · Live caricature",
   },
